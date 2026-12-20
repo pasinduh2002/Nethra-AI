@@ -1,3 +1,2 @@
 # Nethra-AI
 Nethra AI
-  
